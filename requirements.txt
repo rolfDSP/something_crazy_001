@@ -1,0 +1,7 @@
+# Python packages for retraining the model (tools/train_color_model.py).
+# Not needed to build or run the C++ code.
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+model2vec==0.11.0
+scikit-learn==1.9.1
+matplotlib==3.11.2
+numpy==2.5.5

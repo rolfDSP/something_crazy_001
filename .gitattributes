@@ -1,0 +1,5 @@
+# Normalize line endings for text files
+* text=auto eol=lf
+
+# The trained model is binary: never diff or convert it
+*.bin binary
